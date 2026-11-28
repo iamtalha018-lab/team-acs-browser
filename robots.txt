@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iamtalha018-lab.github.io/team-acs-browser/sitemap.xml
